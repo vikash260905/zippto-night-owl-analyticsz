@@ -1,0 +1,24 @@
+# Large generated artifacts (>100 MB GitHub limit) — rebuild via: python src/clean_data.py
+data/processed/zippto.db
+data/processed/orders_delivered_clean.csv
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Secrets & OS files
+.env
+*.pem
+*.key
+.DS_Store
+Thumbs.db
